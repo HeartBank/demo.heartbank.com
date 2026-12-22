@@ -1,0 +1,27 @@
+{
+  "name": "B-Stamp™ drawings",
+  "short_name": "demo.heartbank.com",
+  "description": "Drawings of the B-Stamp™ screens, in English and Khmer. They charge nobody.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fcfbfe",
+  "theme_color": "#632b94",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

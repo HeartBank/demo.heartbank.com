@@ -1,0 +1,1047 @@
+{
+ "pages": [
+  {
+   "id": "scan",
+   "name": "Scan and open"
+  },
+  {
+   "id": "write",
+   "name": "Write"
+  },
+  {
+   "id": "get",
+   "name": "Get stamps"
+  },
+  {
+   "id": "mine",
+   "name": "My stamps"
+  },
+  {
+   "id": "pages",
+   "name": "thank.heartbank.com"
+  },
+  {
+   "id": "post",
+   "name": "Email and packing"
+  }
+ ],
+ "artboards": [
+  {
+   "file": "G1.html",
+   "title": "Scan: a blank stamp",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G2.html",
+   "title": "Scan: not ready yet",
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G3.html",
+   "title": "Scan: one part opens later",
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G4.html",
+   "title": "Scan: everything opens later",
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G5a.html",
+   "title": "Opening 1: who it’s from",
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G5b.html",
+   "title": "Opening 2: who it’s for",
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G5c.html",
+   "title": "Opening 3: the words",
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G6.html",
+   "title": "Open: words only, no account behind it",
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G7.html",
+   "title": "Open: voice, photos, a video, the hour",
+   "x": 3760,
+   "y": 0,
+   "w": 390,
+   "h": 1249,
+   "page": "scan"
+  },
+  {
+   "file": "G8.html",
+   "title": "Open: the giver stays unnamed",
+   "x": 4230,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G9.html",
+   "title": "Scan: the giver took it back",
+   "x": 4700,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G10.html",
+   "title": "Scan: not one of ours",
+   "x": 5170,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G11.html",
+   "title": "Scan: no internet",
+   "x": 5640,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G12.html",
+   "title": "Report a stamp",
+   "x": 6110,
+   "y": 0,
+   "w": 390,
+   "h": 908,
+   "page": "scan"
+  },
+  {
+   "file": "G13.html",
+   "title": "Keep this",
+   "x": 6580,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G1Km.html",
+   "title": "Scan: a blank stamp (Khmer)",
+   "x": 0,
+   "y": 1389,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G2Km.html",
+   "title": "Scan: not ready yet (Khmer)",
+   "x": 470,
+   "y": 1389,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G3Km.html",
+   "title": "Scan: one part opens later (Khmer)",
+   "x": 940,
+   "y": 1389,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G4Km.html",
+   "title": "Scan: everything opens later (Khmer)",
+   "x": 1410,
+   "y": 1389,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G5aKm.html",
+   "title": "Opening 1: who it’s from (Khmer)",
+   "x": 1880,
+   "y": 1389,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G5bKm.html",
+   "title": "Opening 2: who it’s for (Khmer)",
+   "x": 2350,
+   "y": 1389,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G5cKm.html",
+   "title": "Opening 3: the words (Khmer)",
+   "x": 2820,
+   "y": 1389,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G6Km.html",
+   "title": "Open: words only, no account behind it (Khmer)",
+   "x": 3290,
+   "y": 1389,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G7Km.html",
+   "title": "Open: voice, photos, a video, the hour (Khmer)",
+   "x": 3760,
+   "y": 1389,
+   "w": 390,
+   "h": 1275,
+   "page": "scan"
+  },
+  {
+   "file": "G8Km.html",
+   "title": "Open: the giver stays unnamed (Khmer)",
+   "x": 4230,
+   "y": 1389,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G9Km.html",
+   "title": "Scan: the giver took it back (Khmer)",
+   "x": 4700,
+   "y": 1389,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G10Km.html",
+   "title": "Scan: not one of ours (Khmer)",
+   "x": 5170,
+   "y": 1389,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G11Km.html",
+   "title": "Scan: no internet (Khmer)",
+   "x": 5640,
+   "y": 1389,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G12Km.html",
+   "title": "Report a stamp (Khmer)",
+   "x": 6110,
+   "y": 1389,
+   "w": 390,
+   "h": 929,
+   "page": "scan"
+  },
+  {
+   "file": "G13Km.html",
+   "title": "Keep this (Khmer)",
+   "x": 6580,
+   "y": 1389,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G1Dark.html",
+   "title": "Scan: a blank stamp (dark)",
+   "x": 0,
+   "y": 2804,
+   "w": 390,
+   "h": 844,
+   "page": "scan"
+  },
+  {
+   "file": "G7Dark.html",
+   "title": "Open: voice, photos, a video, the hour (dark)",
+   "x": 470,
+   "y": 2804,
+   "w": 390,
+   "h": 1249,
+   "page": "scan"
+  },
+  {
+   "file": "W0.html",
+   "title": "Write: no stamp scanned yet",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W1.html",
+   "title": "Write: how old are you?",
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W2.html",
+   "title": "Write: under 13",
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W3.html",
+   "title": "Write 1: say it",
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W4.html",
+   "title": "Write 1: recording",
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W5.html",
+   "title": "Write 1: the message so far",
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W6.html",
+   "title": "Write 1: type it",
+   "x": 2820,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W7.html",
+   "title": "Write 1: photos or a video",
+   "x": 3290,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W8.html",
+   "title": "Write 1: a video over a minute",
+   "x": 3760,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W9.html",
+   "title": "Write 2: the names",
+   "x": 4230,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W9b.html",
+   "title": "Write 2: staying unnamed",
+   "x": 4700,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W10.html",
+   "title": "Write 3: the hour, nothing picked for you",
+   "x": 5170,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W11.html",
+   "title": "Write 3: the hour, added",
+   "x": 5640,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W12.html",
+   "title": "Write 4: the day",
+   "x": 6110,
+   "y": 0,
+   "w": 390,
+   "h": 881,
+   "page": "write"
+  },
+  {
+   "file": "W13.html",
+   "title": "Write: finish",
+   "x": 6580,
+   "y": 0,
+   "w": 390,
+   "h": 881,
+   "page": "write"
+  },
+  {
+   "file": "W14.html",
+   "title": "Write: it’s ready",
+   "x": 7050,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W0Km.html",
+   "title": "Write: no stamp scanned yet (Khmer)",
+   "x": 0,
+   "y": 1021,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W1Km.html",
+   "title": "Write: how old are you? (Khmer)",
+   "x": 470,
+   "y": 1021,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W2Km.html",
+   "title": "Write: under 13 (Khmer)",
+   "x": 940,
+   "y": 1021,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W3Km.html",
+   "title": "Write 1: say it (Khmer)",
+   "x": 1410,
+   "y": 1021,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W4Km.html",
+   "title": "Write 1: recording (Khmer)",
+   "x": 1880,
+   "y": 1021,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W5Km.html",
+   "title": "Write 1: the message so far (Khmer)",
+   "x": 2350,
+   "y": 1021,
+   "w": 390,
+   "h": 876,
+   "page": "write"
+  },
+  {
+   "file": "W6Km.html",
+   "title": "Write 1: type it (Khmer)",
+   "x": 2820,
+   "y": 1021,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W7Km.html",
+   "title": "Write 1: photos or a video (Khmer)",
+   "x": 3290,
+   "y": 1021,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W8Km.html",
+   "title": "Write 1: a video over a minute (Khmer)",
+   "x": 3760,
+   "y": 1021,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W9Km.html",
+   "title": "Write 2: the names (Khmer)",
+   "x": 4230,
+   "y": 1021,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W9bKm.html",
+   "title": "Write 2: staying unnamed (Khmer)",
+   "x": 4700,
+   "y": 1021,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W10Km.html",
+   "title": "Write 3: the hour, nothing picked for you (Khmer)",
+   "x": 5170,
+   "y": 1021,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W11Km.html",
+   "title": "Write 3: the hour, added (Khmer)",
+   "x": 5640,
+   "y": 1021,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W12Km.html",
+   "title": "Write 4: the day (Khmer)",
+   "x": 6110,
+   "y": 1021,
+   "w": 390,
+   "h": 923,
+   "page": "write"
+  },
+  {
+   "file": "W13Km.html",
+   "title": "Write: finish (Khmer)",
+   "x": 6580,
+   "y": 1021,
+   "w": 390,
+   "h": 911,
+   "page": "write"
+  },
+  {
+   "file": "W14Km.html",
+   "title": "Write: it’s ready (Khmer)",
+   "x": 7050,
+   "y": 1021,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W3Dark.html",
+   "title": "Write 1: say it (dark)",
+   "x": 0,
+   "y": 2084,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "W14Dark.html",
+   "title": "Write: it’s ready (dark)",
+   "x": 470,
+   "y": 2084,
+   "w": 390,
+   "h": 844,
+   "page": "write"
+  },
+  {
+   "file": "H1.html",
+   "title": "heartbank.com: front page",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 1458,
+   "page": "get"
+  },
+  {
+   "file": "H1D.html",
+   "title": "heartbank.com: front page, computer",
+   "x": 470,
+   "y": 0,
+   "w": 1280,
+   "h": 1058,
+   "page": "get"
+  },
+  {
+   "file": "P1.html",
+   "title": "Print 1: choose",
+   "x": 1830,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "P2.html",
+   "title": "Print 2: making it",
+   "x": 2300,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "P3.html",
+   "title": "Print 3: ready",
+   "x": 2770,
+   "y": 0,
+   "w": 390,
+   "h": 995,
+   "page": "get"
+  },
+  {
+   "file": "P4.html",
+   "title": "Print: enough for today",
+   "x": 3240,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "S1.html",
+   "title": "The printed sheet, Letter",
+   "x": 3710,
+   "y": 0,
+   "w": 816,
+   "h": 1056,
+   "page": "get"
+  },
+  {
+   "file": "S2.html",
+   "title": "The printed sheet, A4",
+   "x": 4606,
+   "y": 0,
+   "w": 794,
+   "h": 1123,
+   "page": "get"
+  },
+  {
+   "file": "O1.html",
+   "title": "Mailed 1: choose",
+   "x": 5480,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "O2.html",
+   "title": "Mailed 2: order in",
+   "x": 5950,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "O3.html",
+   "title": "Mailed: none to send right now",
+   "x": 6420,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "O4.html",
+   "title": "Mailed: outside the US",
+   "x": 6890,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "H1Km.html",
+   "title": "heartbank.com: front page (Khmer)",
+   "x": 0,
+   "y": 1598,
+   "w": 390,
+   "h": 1464,
+   "page": "get"
+  },
+  {
+   "file": "H1DKm.html",
+   "title": "heartbank.com: front page, computer (Khmer)",
+   "x": 470,
+   "y": 1598,
+   "w": 1280,
+   "h": 1102,
+   "page": "get"
+  },
+  {
+   "file": "P1Km.html",
+   "title": "Print 1: choose (Khmer)",
+   "x": 1830,
+   "y": 1598,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "P2Km.html",
+   "title": "Print 2: making it (Khmer)",
+   "x": 2300,
+   "y": 1598,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "P3Km.html",
+   "title": "Print 3: ready (Khmer)",
+   "x": 2770,
+   "y": 1598,
+   "w": 390,
+   "h": 1042,
+   "page": "get"
+  },
+  {
+   "file": "P4Km.html",
+   "title": "Print: enough for today (Khmer)",
+   "x": 3240,
+   "y": 1598,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "S1Km.html",
+   "title": "The printed sheet, Letter (Khmer)",
+   "x": 3710,
+   "y": 1598,
+   "w": 816,
+   "h": 1056,
+   "page": "get"
+  },
+  {
+   "file": "S2Km.html",
+   "title": "The printed sheet, A4 (Khmer)",
+   "x": 4606,
+   "y": 1598,
+   "w": 794,
+   "h": 1123,
+   "page": "get"
+  },
+  {
+   "file": "O1Km.html",
+   "title": "Mailed 1: choose (Khmer)",
+   "x": 5480,
+   "y": 1598,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "O2Km.html",
+   "title": "Mailed 2: order in (Khmer)",
+   "x": 5950,
+   "y": 1598,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "O3Km.html",
+   "title": "Mailed: none to send right now (Khmer)",
+   "x": 6420,
+   "y": 1598,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "O4Km.html",
+   "title": "Mailed: outside the US (Khmer)",
+   "x": 6890,
+   "y": 1598,
+   "w": 390,
+   "h": 844,
+   "page": "get"
+  },
+  {
+   "file": "H1Dark.html",
+   "title": "heartbank.com: front page (dark)",
+   "x": 0,
+   "y": 3202,
+   "w": 390,
+   "h": 1458,
+   "page": "get"
+  },
+  {
+   "file": "M1.html",
+   "title": "Mine: what I wrote",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "mine"
+  },
+  {
+   "file": "M2.html",
+   "title": "Mine: what I kept",
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "mine"
+  },
+  {
+   "file": "M3.html",
+   "title": "Mine: nothing saved",
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "mine"
+  },
+  {
+   "file": "M4.html",
+   "title": "Mine: take one back",
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "mine"
+  },
+  {
+   "file": "M1Km.html",
+   "title": "Mine: what I wrote (Khmer)",
+   "x": 0,
+   "y": 984,
+   "w": 390,
+   "h": 844,
+   "page": "mine"
+  },
+  {
+   "file": "M2Km.html",
+   "title": "Mine: what I kept (Khmer)",
+   "x": 470,
+   "y": 984,
+   "w": 390,
+   "h": 844,
+   "page": "mine"
+  },
+  {
+   "file": "M3Km.html",
+   "title": "Mine: nothing saved (Khmer)",
+   "x": 940,
+   "y": 984,
+   "w": 390,
+   "h": 844,
+   "page": "mine"
+  },
+  {
+   "file": "M4Km.html",
+   "title": "Mine: take one back (Khmer)",
+   "x": 1410,
+   "y": 984,
+   "w": 390,
+   "h": 844,
+   "page": "mine"
+  },
+  {
+   "file": "T1.html",
+   "title": "thank.heartbank.com: front page",
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "pages"
+  },
+  {
+   "file": "T2.html",
+   "title": "thank.heartbank.com/hour",
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "pages"
+  },
+  {
+   "file": "T1Km.html",
+   "title": "thank.heartbank.com: front page (Khmer)",
+   "x": 0,
+   "y": 984,
+   "w": 390,
+   "h": 869,
+   "page": "pages"
+  },
+  {
+   "file": "T2Km.html",
+   "title": "thank.heartbank.com/hour (Khmer)",
+   "x": 470,
+   "y": 984,
+   "w": 390,
+   "h": 844,
+   "page": "pages"
+  },
+  {
+   "file": "E1.html",
+   "title": "Email: receipt",
+   "x": 0,
+   "y": 0,
+   "w": 600,
+   "h": 545,
+   "page": "post"
+  },
+  {
+   "file": "E2.html",
+   "title": "Email: in the mail",
+   "x": 680,
+   "y": 0,
+   "w": 600,
+   "h": 405,
+   "page": "post"
+  },
+  {
+   "file": "K1.html",
+   "title": "Packing: the list",
+   "x": 1360,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "post"
+  },
+  {
+   "file": "K2.html",
+   "title": "Packing: one order",
+   "x": 1830,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "post"
+  },
+  {
+   "file": "K3.html",
+   "title": "Packing: nothing to pack",
+   "x": 2300,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "page": "post"
+  },
+  {
+   "file": "E1Km.html",
+   "title": "Email: receipt (Khmer)",
+   "x": 0,
+   "y": 984,
+   "w": 600,
+   "h": 600,
+   "page": "post"
+  },
+  {
+   "file": "E2Km.html",
+   "title": "Email: in the mail (Khmer)",
+   "x": 680,
+   "y": 984,
+   "w": 600,
+   "h": 428,
+   "page": "post"
+  },
+  {
+   "file": "K1Km.html",
+   "title": "Packing: the list (Khmer)",
+   "x": 1360,
+   "y": 984,
+   "w": 390,
+   "h": 844,
+   "page": "post"
+  },
+  {
+   "file": "K2Km.html",
+   "title": "Packing: one order (Khmer)",
+   "x": 1830,
+   "y": 984,
+   "w": 390,
+   "h": 844,
+   "page": "post"
+  },
+  {
+   "file": "K3Km.html",
+   "title": "Packing: nothing to pack (Khmer)",
+   "x": 2300,
+   "y": 984,
+   "w": 390,
+   "h": 844,
+   "page": "post"
+  }
+ ]
+}
