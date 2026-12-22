@@ -68,7 +68,7 @@ W = {
  "t2h": ("One hour", "មួយម៉ោង"), "t2p": ("If a giver adds time to a B-Stamp™, it’s always one hour together. It’s the same for everyone, and it was published here before the first stamp was written.", "ប្រសិនបើអ្នកឲ្យបន្ថែមពេលវេលាលើ B-Stamp™ វាតែងតែជាមួយម៉ោងជាមួយគ្នា។ ដូចគ្នាសម្រាប់មនុស្សគ្រប់គ្នា ហើយបានផ្សាយនៅទីនេះ មុនស្លាកដំបូងត្រូវបានសរសេរ។"), "t2q": ("The hour is between the two of you. HeartBank® doesn’t hold it, count it or ask about it.", "មួយម៉ោងនេះជារឿងរវាងអ្នកទាំងពីរ។ HeartBank® មិនកាន់ មិនរាប់ និងមិនសួរអំពីវាទេ។"), "t2s": ("In force since [ date ]", "ប្រើតាំងពី [ ថ្ងៃខែ ]"),
  # heartbank.com
  "h1h": ("Gift labels that open.", "ស្លាកអំណោយដែលអាចបើកបាន។"), "h1p": ("Write on a B-Stamp™ with your voice, your words or your pictures. Stick it on the gift. They scan it, and it opens.", "សរសេរលើ B-Stamp™ ដោយសំឡេង ពាក្យ ឬរូបភាពរបស់អ្នក។ បិទវាលើអំណោយ។ គេស្កេនវា ហើយវាបើក។"),
- "h1f": ("The stamps are free. If we mail them, you pay the postage.", "ស្លាកមិនគិតថ្លៃទេ។ បើយើងផ្ញើ អ្នកបង់ថ្លៃផ្ញើ។"), "how": ("How it works", "របៀបប្រើ"),
+ "h1f": ("The stamps are free. If we mail them, you pay the postage and card fee.", "ស្លាកមិនគិតថ្លៃទេ។ បើយើងផ្ញើ អ្នកបង់ថ្លៃផ្ញើ និងថ្លៃកាត។"), "how": ("How it works", "របៀបប្រើ"),
  "s1": ("Scan and write", "ស្កេន រួចសរសេរ"), "s1p": ("Point your phone’s camera at a stamp. Say it, or type it. No account needed.", "ដាក់កាមេរ៉ាទូរសព្ទឲ្យចំស្លាក។ និយាយ ឬសរសេរ។ មិនចាំបាច់មានគណនីទេ។"),
  "s2": ("Stick it on", "បិទវា"), "s2p": ("Put the stamp on the gift, where a name tag would go.", "បិទស្លាកលើអំណោយ នៅកន្លែងដាក់ឈ្មោះ។"),
  "s3": ("They open it", "គេបើកវា"), "s3p": ("They scan it and your words open. It still opens years from now.", "គេស្កេនវា ហើយពាក្យរបស់អ្នកបើក។ វានៅតែបើកបានជាច្រើនឆ្នាំទៀត។"),
