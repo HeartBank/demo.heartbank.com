@@ -626,7 +626,7 @@
    "x": 0,
    "y": 0,
    "w": 390,
-   "h": 1458,
+   "h": 1477,
    "page": "get"
   },
   {
@@ -662,7 +662,7 @@
    "x": 2770,
    "y": 0,
    "w": 390,
-   "h": 995,
+   "h": 1015,
    "page": "get"
   },
   {
@@ -732,7 +732,7 @@
    "file": "H1Km.html",
    "title": "heartbank.com: front page (Khmer)",
    "x": 0,
-   "y": 1598,
+   "y": 1617,
    "w": 390,
    "h": 1464,
    "page": "get"
@@ -741,7 +741,7 @@
    "file": "H1DKm.html",
    "title": "heartbank.com: front page, computer (Khmer)",
    "x": 470,
-   "y": 1598,
+   "y": 1617,
    "w": 1280,
    "h": 1102,
    "page": "get"
@@ -750,7 +750,7 @@
    "file": "P1Km.html",
    "title": "Print 1: choose (Khmer)",
    "x": 1830,
-   "y": 1598,
+   "y": 1617,
    "w": 390,
    "h": 844,
    "page": "get"
@@ -759,7 +759,7 @@
    "file": "P2Km.html",
    "title": "Print 2: making it (Khmer)",
    "x": 2300,
-   "y": 1598,
+   "y": 1617,
    "w": 390,
    "h": 844,
    "page": "get"
@@ -768,7 +768,7 @@
    "file": "P3Km.html",
    "title": "Print 3: ready (Khmer)",
    "x": 2770,
-   "y": 1598,
+   "y": 1617,
    "w": 390,
    "h": 1042,
    "page": "get"
@@ -777,7 +777,7 @@
    "file": "P4Km.html",
    "title": "Print: enough for today (Khmer)",
    "x": 3240,
-   "y": 1598,
+   "y": 1617,
    "w": 390,
    "h": 844,
    "page": "get"
@@ -786,7 +786,7 @@
    "file": "S1Km.html",
    "title": "The printed sheet, Letter (Khmer)",
    "x": 3710,
-   "y": 1598,
+   "y": 1617,
    "w": 816,
    "h": 1056,
    "page": "get"
@@ -795,7 +795,7 @@
    "file": "S2Km.html",
    "title": "The printed sheet, A4 (Khmer)",
    "x": 4606,
-   "y": 1598,
+   "y": 1617,
    "w": 794,
    "h": 1123,
    "page": "get"
@@ -804,7 +804,7 @@
    "file": "O1Km.html",
    "title": "Mailed 1: choose (Khmer)",
    "x": 5480,
-   "y": 1598,
+   "y": 1617,
    "w": 390,
    "h": 844,
    "page": "get"
@@ -813,7 +813,7 @@
    "file": "O2Km.html",
    "title": "Mailed 2: order in (Khmer)",
    "x": 5950,
-   "y": 1598,
+   "y": 1617,
    "w": 390,
    "h": 844,
    "page": "get"
@@ -822,7 +822,7 @@
    "file": "O3Km.html",
    "title": "Mailed: none to send right now (Khmer)",
    "x": 6420,
-   "y": 1598,
+   "y": 1617,
    "w": 390,
    "h": 844,
    "page": "get"
@@ -831,7 +831,7 @@
    "file": "O4Km.html",
    "title": "Mailed: outside the US (Khmer)",
    "x": 6890,
-   "y": 1598,
+   "y": 1617,
    "w": 390,
    "h": 844,
    "page": "get"
@@ -840,9 +840,9 @@
    "file": "H1Dark.html",
    "title": "heartbank.com: front page (dark)",
    "x": 0,
-   "y": 3202,
+   "y": 3221,
    "w": 390,
-   "h": 1458,
+   "h": 1477,
    "page": "get"
   },
   {
@@ -959,7 +959,7 @@
    "x": 0,
    "y": 0,
    "w": 600,
-   "h": 545,
+   "h": 492,
    "page": "post"
   },
   {
@@ -1004,7 +1004,7 @@
    "x": 0,
    "y": 984,
    "w": 600,
-   "h": 600,
+   "h": 543,
    "page": "post"
   },
   {
