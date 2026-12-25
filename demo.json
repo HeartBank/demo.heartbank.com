@@ -1,0 +1,142 @@
+{
+ "$comment": "What makes this demo site itself. The template is kit/ (a copy of brand.333.eco/demo/).",
+ "host": "demo.heartbank.com",
+ "name": "heartbank.com",
+ "body": "heartbank",
+ "accent": [
+  "#632b94",
+  "#c9a6ec"
+ ],
+ "canvases": [
+  {}
+ ],
+ "hero": {
+  "pins": [
+   "G7.html",
+   "W3.html",
+   "H1.html",
+   "G5c.html",
+   "T1.html"
+  ],
+  "lede": {
+   "en": "A B-Stamp™ is a gift label. You scan it, write on it, and stick it on a gift; the person who gets the gift scans it, and it opens. These are drawings. They charge nobody.",
+   "km": "B-Stamp™ គឺជាស្លាកសម្រាប់អំណោយ។ អ្នកស្កេនវា សរសេរលើវា រួចបិទវាលើអំណោយ ហើយអ្នកទទួលស្កេនវា នោះវាក៏បើក។ ទាំងនេះជាគំនូរ។ វាមិនគិតប្រាក់ពីនរណាទេ។"
+  }
+ },
+ "og": {
+  "title": "B-Stamp™: drawings",
+  "description": "Screens for B-Stamp™, a gift label you scan to open. Drawn in English and Khmer. They charge nobody.",
+  "alt": "A woman draws a phone screen at a table. B-Stamp screens hang from a line on the wall above her."
+ },
+ "groups": [
+  {
+   "id": "heartbank",
+   "name": {
+    "en": "heartbank.com",
+    "km": "heartbank.com"
+   },
+   "covers": [
+    "H1.html",
+    "P1.html",
+    "P3.html"
+   ],
+   "parts": [
+    {
+     "pages": [
+      "get"
+     ],
+     "name": {
+      "en": "Get stamps",
+      "km": "យក B-Stamp™"
+     },
+     "say": {
+      "en": "The front page, printing a sheet at home, and having some mailed.",
+      "km": "ទំព័រមុខ ការបោះពុម្ពនៅផ្ទះ និងការឲ្យផ្ញើមក។"
+     }
+    },
+    {
+     "pages": [
+      "post"
+     ],
+     "name": {
+      "en": "Email and packing",
+      "km": "អ៊ីមែល និងការវេចខ្ចប់"
+     },
+     "say": {
+      "en": "The two emails of a mailed pack, and the desk where it is packed.",
+      "km": "អ៊ីមែលពីរសម្រាប់កញ្ចប់ដែលផ្ញើ និងតុដែលវេចខ្ចប់វា។"
+     }
+    }
+   ]
+  },
+  {
+   "id": "thank",
+   "name": {
+    "en": "thank.heartbank.com",
+    "km": "thank.heartbank.com"
+   },
+   "parts": [
+    {
+     "pages": [
+      "pages"
+     ],
+     "name": {
+      "en": "The front page",
+      "km": "ទំព័រមុខ"
+     },
+     "say": {
+      "en": "Where a stamp leads, and what an hour given is.",
+      "km": "កន្លែងដែល B-Stamp™ នាំទៅ និងអត្ថន័យនៃមួយម៉ោងដែលបានឲ្យ។"
+     }
+    },
+    {
+     "pages": [
+      "scan"
+     ],
+     "name": {
+      "en": "Scan and open",
+      "km": "ស្កេន ហើយបើក"
+     },
+     "say": {
+      "en": "What the person who gets the gift sees.",
+      "km": "អ្វីដែលអ្នកទទួលអំណោយឃើញ។"
+     }
+    },
+    {
+     "pages": [
+      "write"
+     ],
+     "name": {
+      "en": "Write",
+      "km": "សរសេរ"
+     },
+     "say": {
+      "en": "Say it, type it, add photos, and choose the day it opens.",
+      "km": "និយាយ វាយអក្សរ បន្ថែមរូបថត និងជ្រើសថ្ងៃដែលវាបើក។"
+     }
+    },
+    {
+     "pages": [
+      "mine"
+     ],
+     "name": {
+      "en": "My stamps",
+      "km": "B-Stamp™ របស់ខ្ញុំ"
+     },
+     "say": {
+      "en": "What you wrote, and what you kept.",
+      "km": "អ្វីដែលអ្នកបានសរសេរ និងអ្វីដែលអ្នកបានរក្សាទុក។"
+     }
+    }
+   ]
+  }
+ ],
+ "small": {
+  "en": "HeartBank® is a data bank of gratitude. It is not a chartered bank or financial institution; it does not provide banking services, hold deposits, or extend credit. These are drawings, not the real site. They charge nobody, and the codes on the drawn sheets open nothing. The names and pictures are made up. The Khmer is our own placeholder until a native reader approves it. Hidden from search by named crawler; shareable by link. This site counts visits without cookies.",
+  "km": "HeartBank® ជាឃ្លាំងទិន្នន័យនៃការដឹងគុណ។ វាមិនមែនជាធនាគារមានអាជ្ញាប័ណ្ណ ឬស្ថាប័នហិរញ្ញវត្ថុទេ ហើយមិនផ្តល់សេវាធនាគារ មិនទទួលរក្សាប្រាក់បញ្ញើ ឬផ្តល់ឥណទានឡើយ។ ទាំងនេះជាគំនូរ មិនមែនគេហទំព័រពិតទេ។ វាមិនគិតប្រាក់ពីនរណាទេ ហើយកូដនៅលើសន្លឹកដែលបានគូរមិនបើកអ្វីឡើយ។ ឈ្មោះ និងរូបភាពទាំងអស់គ្រាន់តែប្រឌិត។ ភាសាខ្មែរនេះជាសេចក្តីព្រាងរបស់យើង រង់ចាំការពិនិត្យពីអ្នកភាសាខ្មែរ។ ទំព័រនេះមិនបង្ហាញក្នុងម៉ាស៊ីនស្វែងរកទេ តែអាចចែករំលែកតាមតំណបាន។ ទំព័រនេះរាប់ចំនួនអ្នកមកមើលដោយមិនប្រើខូគី។"
+ },
+ "media": {
+  "register": "M-0091",
+  "credit": "HeartBank®"
+ }
+}
