@@ -11,7 +11,7 @@ live={}                                                             # the live w
 for k,v in re.findall(r'^\s+([a-z_0-9A-Z]+): (\[".*"\]),?\s*$',(ROOT.parents[1]/'thank.heartbank.com/src/words.ts').read_text(),re.M):
     try: live[k]=json.loads(v)
     except ValueError: pass
-USE='t2h t2p t2m t2q t2o w0b count privacy terms taken m1h step w3h w3f sayit typeit addpics upto yournote yourvoice edit w5h w9h w9for w9from w9un w9f w9h1 w12h w12a w12b w10p w10f g4h g4p tellb tellf w14s w14a w14b link linkf wrote kept waiting sheets settings takeback open m1c cont g3d w_off sh_at sh_p sh_blank sh_used l_note l_voice l_photo l_photos l_hour voice play pause addpics photo_n g13h g13p g13f done again'.split()
+USE='t2h t2p t2m t2q t2o w0b count privacy terms taken m1h step w3h w3f sayit typeit addpics upto yournote yourvoice edit w5h w9h w9for w9from w9un w9f w9h1 w12h w12a w12b w10p w10f g4h g4p tellb tellf w14s w14a w14b link linkf wrote kept waiting sheets settings takeback open m1c cont g3d w_off sh_at sh_p sh_blank sh_used l_note l_voice l_photo l_photos l_hour voice play pause addpics photo_n w13h w12h g13h g13p g13f done again'.split()
 W={**old['LIVE'],**{k:live[k] for k in USE},**old['NEW']}
 SAMPLE={**old['SAMPLE'],'ta':["Grandpa","តា"],'day':["7 January","ថ្ងៃទី ៧ មករា"],'d1':["21 December","ថ្ងៃទី ២១ ធ្នូ"],'day2':["14 April","ថ្ងៃទី ១៤ មេសា"],'note3':["You taught me to ride a bicycle and never let go too early. This scarf is for your mornings.","តាបានបង្រៀនចៅជិះកង់ ហើយមិនដែលលែងដៃលឿនពេកទេ។ ក្រមានេះសម្រាប់ពេលព្រឹករបស់តា។"]}
 PAPER=lambda i:paper(i)
@@ -22,7 +22,7 @@ hero=PAPER('pp')+'<div class="sun"></div>'+leaves()+'<div class="rib"></div>'+WI
 MARK=f'<span class="wm" aria-hidden="true">Heart<svg viewBox="0 0 24 24"><path fill="currentColor" d="{EM}"/></svg>ank<sup>®</sup></span><span class="sr">HeartBank®</span>'
 VOICE=''.join(f'<b style="height:{h*3}px"></b>' for h in (2,4,6,3,7,5,8,4,6,5,3,6,7,4,2,5,8,6,3,5,4,2,4,6,3))
 D=dict(W=W,C=old['CARDS'],S=SAMPLE,A={k:card(k) for k in ORDER},P={k:panel(k) for k in('scan','hour','kept','print')},order=ORDER,bow=BOW,lab=LAB,paper=PAPER('pq'),voice=VOICE,photos=[uniq(photo1(),'x1'),uniq(photo2(),'x2')],
- tapwin=WIN(inside(),'<span class="nm a"></span><span class="nm b"></span>').replace('@F@',blank_label()),smallwin=WIN(inside(),'','open').replace('@F@',lab()),emb=f'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="{EM}"/></svg>')
+ tapwin=WIN(inside(),'<span class="nm a"></span><span class="nm b"></span>').replace('@F@',blank_label()),smallwin=WIN(inside(),'','open').replace('@F@',lab()),blank=f'<svg class="lab" viewBox="-20 -20 640 640" aria-hidden="true">{blank_label()}</svg>',lit=f'<svg class="lab" viewBox="-20 -20 640 640" aria-hidden="true">{inside()}</svg>',emb=f'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="{EM}"/></svg>')
 data=json.dumps(D,ensure_ascii=False).replace('</','<\\/')
 page=(ROOT/'page.html').read_text()
 for k,v in dict(FONTS=(ROOT/'art/fonts.txt').read_text().strip(),CSS=(ROOT/'style.css').read_text(),MARK=MARK,HERO=hero,BOW=BOW,DATA=data,JS=(ROOT/'page.js').read_text()).items(): page=page.replace('@@'+k+'@@',v)

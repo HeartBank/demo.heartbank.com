@@ -86,3 +86,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 @media (prefers-reduced-motion:no-preference){.fly i{animation:pt 14s ease-in-out infinite}.gt+.sh>*{animation:up .7s both cubic-bezier(.2,.8,.2,1)}.gt+.sh>:nth-child(2){animation-delay:.08s}.gt+.sh>:nth-child(3){animation-delay:.16s}.gt+.sh>:nth-child(n+4){animation-delay:.24s}}
 @keyframes up{from{opacity:0;transform:translateY(22px)}}
 @media (max-width:899px){html[lang=km] .hero{height:752px}html[lang=km] .hero .win{top:314px}.fly i:nth-child(1),.fly i:nth-child(4),.fly i:nth-child(6){display:none}}
+.still .gt+.sh>*{animation:none!important}
+.tp .paper{-webkit-mask:linear-gradient(100deg,#0000 120px,#000 210px);mask:linear-gradient(100deg,#0000 120px,#000 210px)}.wt .tp .paper{-webkit-mask:radial-gradient(150px 60px at 70px 34px,#0000 60%,#000),linear-gradient(#000 38%,#0001 47%);mask:radial-gradient(150px 60px at 70px 34px,#0000 60%,#000),linear-gradient(#000 38%,#0001 47%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.pvw{position:relative;margin:auto 0;height:176px;border-radius:26px;overflow:hidden;background:var(--paper);display:flex;justify-content:center;align-items:center;gap:6px;color:#4a1f72}.pvw .rib{bottom:auto;top:78px;height:26px;z-index:0}.pvw .paper{opacity:.8}.lbl{position:relative;width:152px;height:152px}.lbl .lab{width:100%;filter:drop-shadow(0 8px 8px #1d063a55)}.ln{position:absolute;left:13%;right:21%;top:39%;text-align:center;font:600 20px/1.2 Newsreader,"Noto Sans Khmer",serif;overflow-wrap:anywhere}.ln small{display:block;font:400 12px/1.3 "IBM Plex Sans","Noto Sans Khmer",sans-serif;color:#6a4a7e}.lit .ln{color:#5a2408}.lit small{color:#7a4318}html[lang=km] .ln{line-height:1.6;font-size:16px;top:36%}.op1{--w:140px}.op1 .win{--t:0s;left:22px;top:6px}.op1 .halo{opacity:.7}.op1 .fan{display:none}
+.hp .mk{text-shadow:0 1px 6px #3a1050aa}
+@media (min-width:900px){.pan.hour em{max-width:21em}}
+.ph .fan{animation:none!important}.ph.rest .gt+.sh>*{animation:none!important}
+.lbl.day .ln,html[lang=km] .lbl.day .ln{top:44%;left:14%;right:30%}.lbl.day .ln small{display:none}
